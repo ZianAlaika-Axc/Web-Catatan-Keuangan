@@ -1,6 +1,6 @@
 // Service worker KasMawrennzz: menyimpan file web supaya bisa dibuka offline.
 // Naikkan nomor versi ini setiap kali file web berubah, supaya cache lama diganti.
-const CACHE = "kasmawrennzz-v2";
+const CACHE = "kasmawrennzz-v3";
 const ASSETS = [
   "./",
   "./index.html",
