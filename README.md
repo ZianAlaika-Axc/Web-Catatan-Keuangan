@@ -4,13 +4,17 @@ Web catatan keuangan pribadi untuk mencatat pemasukan, pengeluaran, dan transfer
 
 ## Fitur
 
-- Catat pemasukan, pengeluaran, dan transfer antar-dompet
-- Kelola beberapa dompet, misalnya tunai dan e-wallet
-- Target tabungan (goals) dengan progres
+- Catat pemasukan, pengeluaran, dan transfer antar-dompet, lengkap dengan edit transaksi dan urungkan hapus
+- Kelola beberapa dompet (tambah, ubah nama/ikon, koreksi saldo), misalnya tunai dan e-wallet
+- Target tabungan (goals) dengan progres, riwayat mutasi, pindah antar-celengan, dan ambil tabungan langsung pakai
+- Pinjam-piutang dua arah dengan pengingat janji kembali/bayar dan riwayat lunas
 - Anggaran bulanan per kategori
-- Laporan dan ringkasan keuangan
-- Mode gelap mengikuti pengaturan perangkat
-- Data tersimpan di browser lewat `localStorage`, jadi tidak terkirim ke server
+- Laporan dan ringkasan keuangan, ekspor CSV sebagai file
+- Backup dan pulihkan seluruh data dalam satu file JSON (dari Pengaturan atau Laporan)
+- Pengaturan nama sapaan, tema terang/gelap/ikuti perangkat, dan pengingat malam
+- Pengguna baru disambut layar awal untuk mengisi nama dan saldo awal, atau melihat data contoh
+- Bisa diinstal sebagai PWA dan dibuka offline
+- Data tersimpan di browser lewat `localStorage` (kunci `kasku.v2`), jadi tidak terkirim ke server dan tidak tersinkron antar-perangkat
 
 ## Struktur file
 
